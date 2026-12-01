@@ -3,3 +3,8 @@ scripts/__pycache__/
 /Data
 /Models
 /mlruns
+.vscode/
+__pycache__/
+.ipynb_checkpoints/
+.env
+.venv/
